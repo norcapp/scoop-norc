@@ -1,12 +1,12 @@
 {
-    "version": "0.3.2",
+    "version": "0.3.3",
     "description": "Headless cron job scheduler for norc — installs a per-user Scheduled Task (`norc bridge`) that syncs this machine's crontab with the norc web vault.",
     "homepage": "https://norc.app/cli",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/norcapp/norc-cli/releases/download/v0.3.2/norc-win-x64.exe#/norc.exe",
-            "hash": "d3eae94fd7349f589cf73abaa96ce0341f2439375be5a7c694d527d6aa00d9b3"
+            "url": "https://github.com/norcapp/norc-cli/releases/download/v0.3.3/norc-win-x64.exe#/norc.exe",
+            "hash": "a7815a69c82bc7115548a4115556f7419b263a891d6ada91c7f7fb83a52a7a9a"
         }
     },
     "bin": "norc.exe",
